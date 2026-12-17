@@ -99,3 +99,4 @@ This assessment is limited to source-code inspection and static analysis. It doe
 ## Disclaimer
 
 This project was performed for educational and defensive cybersecurity purposes as part of the CodeAlpha Cybersecurity Internship.
+
