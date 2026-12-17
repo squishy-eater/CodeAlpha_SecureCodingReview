@@ -50,7 +50,7 @@ CodeAlpha_SecureCodingReview/
 Clone the repository:
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/CodeAlpha_SecureCodingReview.git
+git clone https://github.com/squishy-eater/CodeAlpha_SecureCodingReview
 cd CodeAlpha_SecureCodingReview
 ```
 
